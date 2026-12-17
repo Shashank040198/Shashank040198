@@ -15,7 +15,7 @@ My projects explore robot grasping, aviation reports, and environmental data —
 ## Featured work
 
 ### Robo Project
-Exploring how robots with different bodies can share a learned world model for grasping in simulation. *Repository private.*
+Exploring how robots with different bodies can share a learned world model for grasping in simulation. *Repository private.* In simulation, with five demonstrations, a UR5e using a Panda-trained world model succeeded on 88 of 100 layouts versus 4 of 100 when trained from scratch. Across eight other demonstration sets, success averaged 82.5% versus 19%; results varied. This used one simulator, cubes and exact positions, not a real robot.
 
 ### Aviation Maintenance NLP
 A DATA 622 project with Abby Kuhn using NLP on FAA Service Difficulty Reports, with a 737NG explorer. [Explore the website](https://sdr-explorer-737ng.onrender.com).
