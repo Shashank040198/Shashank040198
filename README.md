@@ -6,7 +6,7 @@ Hi, I'm Shashank! My background includes backend development at Cognizant.
 
 My projects explore robot grasping, aviation reports, and environmental data — with code and data as common threads.
 
-[Experience and projects](Experience-and-Projects.md)]
+[Experience and projects](Experience-and-Projects.md)
 
 **Tools:** Python · SQL · Java · PySpark · scikit-learn · Azure · Tableau
 
